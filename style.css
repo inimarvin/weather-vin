@@ -1,0 +1,186 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f172a; /* Warna background gelap modern */
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(30, 41, 59, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+/* Area Konten Utama */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Kartu Cuaca */
+.card {
+    width: 100%;
+    max-width: 420px;
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    padding: 35px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* Input Pencarian */
+.search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.search input::placeholder {
+    color: #e0f2fe;
+}
+
+.search button {
+    border: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 1.2rem;
+}
+
+.search button:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* Info Cuaca */
+.icon-box {
+    margin: 20px 0;
+}
+
+.temp {
+    font-size: 75px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.city {
+    font-size: 36px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.description {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.8;
+    text-transform: capitalize;
+}
+
+/* Detail Tambahan */
+.details {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.info p:first-child {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.info p:last-child {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* Footer */
+.footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* --- RESPONSIVE MOBILE (PENTING) --- */
+@media (max-width: 480px) {
+    .main-content {
+        padding: 10px; /* Kurangi padding luar di HP */
+    }
+
+    .card {
+        padding: 25px 20px;
+        border-radius: 20px; /* Sedikit lebih kotak di HP */
+    }
+
+    .temp {
+        font-size: 60px;
+    }
+
+    .city {
+        font-size: 28px;
+    }
+
+    .details {
+        flex-direction: row; /* Tetap horizontal di HP */
+        gap: 5px;
+    }
+}
